@@ -41,7 +41,7 @@ OZONE_THRESHOLD = 70.0             # ppb
 # OpenAQ API Configuration
 # ──────────────────────────────────────────────
 OPENAQ_BASE_URL = "https://api.openaq.org/v3"
-OPENAQ_API_KEY = os.getenv("OPENAQ_API_KEY", "71442d2762c71b047a1bf19ec3b67e8285fd2c83e66b0888c2b3f2649831e48a")
+OPENAQ_API_KEY = os.getenv("OPENAQ_API_KEY", "")
 # To use the OpenAQ API, get a free key at: https://openaq.org
 # Then set it:  set OPENAQ_API_KEY=your_key_here  (Windows)
 #           or: export OPENAQ_API_KEY=your_key_here (Linux/Mac)
